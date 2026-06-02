@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+         function greet(name){
+             console.log(name +" "+ " is a good boy");
+         }
+         let name1="harry"
+         let name2="mayank"
+         let name3="deepansh"
+         let name4="ayush"
+        
+         greet(name1);
+         greet(name2);
+         greet(name3);
+         greet(name4);
+
+         
+         function greet(name,greetText){
+             console.log(greetText + " "+ name);
+            
+         }
+         let name5="harry"
+         let name6="mayank"
+         let name7="deepansh"
+         let name8="ayush"
+         let greetText= "Good Morning"
+         greet(name5,greetText);
+         greet(name6,greetText);
+        greet(name7,greetText);
+        greet(name8,greetText);
+
+        function sum(a,b,c){
+            d=a+b+c;
+            return d;
+        }
+        console.log(sum(1,2,3));
+        //*******************************************************************REST OPERATOR*********************************************
+        function calculateCartPrice(...num){
+            return num
+        }
+       // console.log(calculateCartPrice(200,300,400,500,600));
+
+        function calculateCartPrice1(val1,val2,...num){
+            return val1
+        }
+        //console.log(calculateCartPrice1(200,300,400,500,600));
+
+        const user={
+            name:"khushi",
+            id:1234
+        }
+        function one(anyobject){
+          //console.log(`name is ${anyobject.name} and id is ${anyobject.id}`);
+          
+        }
+        one(user)
+
+        const newArray = [200,300,400,500]
+        function two(getarray){
+            return getarray[1]
+        }
+        console.log(two(newArray));
+
+       // **************************************GLOBAL AND LOCAL SCOPE****************************************************************
+       let a=300
+       if(true){
+        let a=10
+        const b=20
+        console.log("INNER:", a);
+       }
+       console.log(a);
+
+       function x(){
+          const username="khushi"
+          function y(){
+            const website="youtube"
+            console.log(username);
+            console.log(website);
+        }
+       
+        y()
+       }
+       x()
+      
+       
+        
+      
+
+    </script>
+    
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

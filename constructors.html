@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>prototype</title>
+</head>
+<body>
+    <script>
+        class Railwayform{
+            constructor(name,trainno){
+            console.log("CONSTRUCTOR CALLED" + name+" "+trainno)
+            this.name=name
+            this.trainno=trainno
+            }
+            submit(){
+                alert(this.name + ":your form is subbmited with trainno." + this.trainno)
+            }
+            cancel(){
+                alert(this.name + ":your form is scanclled with trainno." + this.trainno) 
+            }
+            
+        }
+        let Jiyanform = new Railwayform("jiyan",1234)
+      
+        let Jiyanform1 = new Railwayform("jiyan1",1567)
+        let Jiyanform2 = new Railwayform("jiyan1",6779)
+        
+        Jiyanform.submit()
+        Jiyanform1.submit()
+        Jiyanform2.submit()
+        Jiyanform2.cancel()
+    </script>
+</body>
+</html>

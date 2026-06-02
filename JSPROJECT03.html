@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #green{
+            height: 80px;
+            width: 80px;
+            background-color: green;
+            border: 3px solid black;
+        }
+        #blue{
+            height: 80px;
+            width: 80px;
+            background-color: blue;
+            border: 3px solid black;
+        }
+        #red{
+            height: 80px;
+            width: 80px;
+            background-color: red;
+            border: 3px solid black;
+        }
+        #yellow{
+            height: 80px;
+            width: 80px;
+            background-color: yellow;
+            border: 3px solid black;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="container">
+        <div class="hii" id="green"></div>
+        <div class="hii" id="blue"></div>
+        <div class="hii" id="red"></div>
+        <div class="hii" id="yellow"></div>
+        <div id="google"><a href="https://google.com">google</a> </div>
+    </div>
+    
+</body>
+<script>
+   
+    //document.getElementById("green").onclick=function(){
+       // alert("clicked")}
+       
+       document.getElementById("container").addEventListener("click",function(e){
+          console.log("clicked inside container");
+          },false)
+       document.getElementById("green").addEventListener("click",function(e){
+          console.log("clicked on green");
+          e.stopPropagation()
+         },false)
+         document.getElementById("google").addEventListener("click",function(e){
+            e.preventDefault()
+            console.log("google clicked");
+        },false)
+        
+            document.getElementById("green").addEventListener("click",function(e){
+            console.log(e.target);
+            let removeIt=e.target
+            removeIt.remove()
+            
+        })
+            
+        
+
+   
+</script>
+</html>

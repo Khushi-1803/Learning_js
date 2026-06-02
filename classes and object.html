@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Railwayform{
+            submit(){
+                alert(this.name + ":your form is subbmited with trainno." + this.trainno)
+            }
+            cancel(){
+                alert(this.name + ":your form is scanclled with trainno." + this.trainno) 
+            }
+            fill(name,trainno){
+                this.name=name
+                this.trainno=trainno
+            }
+        }
+        let Jiyanform = new Railwayform
+        Jiyanform.fill("Jiyan",1234)
+        let Jiyanform1 = new Railwayform
+        let Jiyanform2 = new Railwayform
+        Jiyanform1.fill("Jiyan1",1234)
+        Jiyanform2.fill("Jiyan1",1235)
+        Jiyanform.submit()
+        Jiyanform1.submit()
+        Jiyanform2.submit()
+        Jiyanform2.cancel()
+
+    </script>
+    
+</body>
+</html>

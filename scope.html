@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    //******************************LEXICAL SCOPING**************************************************************************************
+    function outer(){
+        let username ="hitesh"
+        console.log("outer",secret);
+        
+        function inner(){
+            let secret="123"
+            console.log("inner",username);
+            
+        }
+        function innertwo(){
+            console.log("innertwo",username);
+            console.log(secret);
+            
+            
+        }
+        inner()
+        innertwo()
+    }
+    outer()
+    console.log(("too outer",username));
+    //************************************closure*************************************************************************************
+    function myfunc(){  //closure means if we r returning a function it means we dont only returning function we are also
+                        //returning its lexical scope means outer function also
+        const name="mozila";
+        function displayname(){
+            console.log(name);
+            
+        }
+        return displayname
+    }
+    const func =myfunc();
+    myfunc();
+    
+</script>
+</html>

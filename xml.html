@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button>submit</button>
+    <img src="dog1.jpeg">
+</body>
+<script>
+    const button= document.querySelector('button')
+    button.addEventListener('click',() =>{
+        const xhr=new XMLHttpRequest() //we just create an object XMLHttpRequest and store it in xhr variable xhr is a function 
+        // that stores data ion object form
+       
+        
+        xhr.responseType = 'json' //data will come in json format
+        // xhr.addEventListener('load',() => { //we applied eventlistener 'load' that means load the function when data comes
+        //     console.log(xhr.response)
+        //    Image.src=xhr.response.message
+        
+        // xhr.open('GET', 'https://httpbin.org/anything')
+      
+        xhr.onload = () => {   //work same as onload function
+            //  image.src=xhr.response.message
+            console.log(xhr)
+        }
+        xhr.open('GET','https://dog.ceo/api/breeds/image/random')//we are using get method and sending request on this url
+        xhr.send()//calling send method when we call this means request is gone and when response come load function calls
+    
+        })
+   
+</script>
+</html>

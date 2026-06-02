@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let p = new Promise((resolve, reject) => {
+            console.log("promise is panding");
+            setTimeout(() => {
+                console.log("i am fullfilled");
+                 resolve(true)
+                
+            }, 2000)
+        })
+        let p1 = new Promise((resolve, reject) => {
+            console.log("promise is panding");
+            setTimeout(() => {
+                // console.log("i am rejected");
+                // resolve(true)
+                reject(new Error("here is a error"))
+            }, 5000)
+        })
+            p.then((value) => {
+                console.log(value)
+            })
+            p1.catch((error) => {
+                console.log("some error occured")
+            })
+        
+
+
+
+
+    </script>
+
+
+</body>
+
+</html>

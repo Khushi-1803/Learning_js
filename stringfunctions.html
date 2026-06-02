@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>string function</title>
+</head>
+<body>
+    <script>
+        var str="These are a laptop"
+        console.log(str);
+        var position=str.indexOf("la")
+        console.log(position)
+
+        position=str.lastIndexOf("pt");
+        console.log(position)
+
+        var substr=str.slice(1,6);
+        console.log(substr)
+
+        var replased=str.replace("laptop","phone")
+        console.log(replased)
+
+        console.log(str.toUpperCase());
+        console.log(str.toLocaleLowerCase());
+
+        var newstr=str.concat("and phone")
+        console.log(newstr)
+
+        var strwithwhitespace="   this    contains whitespace                   "
+        console.log(strwithwhitespace)
+        console.log(strwithwhitespace.trim());
+
+        var char=str.charAt(2)
+        console.log(char)
+        let name=new String("Khushi")
+        console.log(name)
+    </script>
+    
+</body>
+</html>

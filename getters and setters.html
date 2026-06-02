@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript And Developer Console</title>
+</head>
+<body>
+    <script>
+        class User{
+            constructor(email,password){
+                this.email=email
+                this.password=password
+            }
+            get email(){
+                return this._email.toUpperCase()
+            }
+            set email(value){
+                return  this._email=value
+            }
+            get password(){
+                return `${this._password}khussshiii`
+            }
+            set password(value){
+               this._password=value
+            }
+        }
+        const khushi = new User("khushi@13","abx")
+        console.log(khushi.email)
+    </script>
+</body>
+</html>

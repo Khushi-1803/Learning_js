@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+        }
+        .one{
+            display:flex;
+            list-style: none;
+            
+           
+        }
+        .one li{
+            margin: 50px;
+            font-size: 40px;
+            margin-top: 20px;
+           
+        }
+        /* .conn{
+            background-color: bisque;
+            height: 80px;
+        } */
+           
+        a{
+            text-decoration: none;
+        }
+        /* #two{
+            color: red;
+        } */
+         button{
+            margin-left: 450px;
+         }
+    </style>
+    <script>
+        // document.getElementsById("two")[0].firstElementChild.style.color="green"
+        //  document.getElementsById("five")[0].lastElementChild.style.color="green"
+
+        //  Array.from(document.getElementsByTagName("li")).forEach((element) =>{
+        //     element.style.background = "red";
+        //  })
+        function changeColor(){
+            var li = document.getElementById("two");
+            li.style.color = "red"
+        }
+    </script>
+    <div class="conn" id="six">
+        <ul class="one">
+           <a href = " "><li id="two">Home</li></a> 
+           <a href = " "> <li id="three">Brand</li></a>
+            <a href = " "> <li id="four">About us</li></a>
+            <a href = " "> <li id="five">Contact us</li></a>
+        </ul>
+    </div>
+    <button onclick="changeColor()">CHANGE COLOR</button>
+</body>
+</html>

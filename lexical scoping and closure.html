@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cookies</title>
+</head>
+
+<body>
+    <script>
+        function outer(){
+            let username="khushi"
+            // console.log( secret);
+            function inner(){
+                let secret="my123"
+                console.log("inner",username)
+            }
+            function innerTwo(){
+               console.log("inner",username)
+            //    console.log(secret)
+            }
+            inner()
+           innerTwo()
+        }
+           outer()
+        // console.log("TOO OUTER",username)
+
+        // closure
+
+        function makeFunc(){
+            const name="Mozila"
+            function displayname(){
+                console.log(name);
+            }
+             displayname();
+        }
+        
+        makeFunc();
+        
+    
+        
+    </script>
+</body>
+</html>

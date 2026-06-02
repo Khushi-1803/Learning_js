@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    // fetch("https://dummyjson.com/test").then((a) => { //fetch is a promise when it is resolved response is passed into callback(then) 
+    //                                                  // which contain all response object but have no data
+    //         console.log(a)
+    // })
+
+    // fetch("https://dummyjson.com/test").then((res) => { it will give promise
+    //       console.log(res.json());
+    // })
+
+    fetch("https://dummyjson.com/products")
+            .then((res) =>  res.json())
+            .then((data) =>{  console.log(data)
+            // .catch((err) => {
+            //     console.log(err);
+            // })
+        });
+   
+</script>
+</html>

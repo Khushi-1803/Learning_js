@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        async function hello(){
+            let delhiweather= new Promise((resolve,reject)=>{
+                setTimeout(()=>{
+                    resolve("27 deg")
+                },1000)
+            })
+            let meerutweather= new Promise((resolve,reject)=>{
+                setTimeout(()=>{
+                    resolve("21 deg")
+                },7000)
+            })
+            console.log("fetching delhi weather please wait...")
+            let delhiW=await delhiweather
+            console.log(" delhi weather has been")
+            console.log("fetching meerut weather please wait...")
+             let mrtW=await meerutweather
+            console.log("meerut weather has been fetched")
+             return[delhiW,mrtW]
+        }
+       console.log("welcome to weather room")
+       let a=hello()
+       a.then((value)=>{
+        console.log(value)
+       })
+       
+    </script>
+    
+</body>
+</html>

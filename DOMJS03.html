@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul class="language">
+        <li>javascript</li>
+    </ul>
+</body>
+<script>
+
+    //****************************************adding a value***************************************************************************
+    function addLanguage(langname){                 //everytime traversing occur when fuction calls
+        const li=document.createElement("li")
+        li.innerHTML=`${langname}`
+        document.querySelector(".language").
+        appendChild(li)
+    }
+    addLanguage("python")
+
+    function addOptLanguage(langname){  //this is better approach
+        const li=document.createElement("li")
+        li.appendChild(document.createTextNode(langname))
+        document.querySelector(".language").appendChild(li)
+    }
+    addOptLanguage("golang")
+
+    //****************************************edit a value***************************************************************************
+    const secondlang=document.querySelector("li:nth-child(2)")
+    const newli=document.createElement("li")
+    newli.textContent="mojo"
+    secondlang.replaceWith(newli)
+
+    const lastlang=document.querySelector("li:last-child")
+ lastlang.remove()
+</script>
+</html>

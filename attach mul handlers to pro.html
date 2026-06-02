@@ -1,0 +1,19 @@
+<html>
+  <body>
+    <p>hi</p>
+    <script>
+        let p1=new Promise((resolve,reject) =>{
+            alert("I am not resolved yet!!")
+            setTimeout(()=>{
+                resolve(1);
+            },2000)
+        })
+        p1.then(() =>{
+           console.log("I am resolved sucessfully")
+        })
+        p1.then(() =>{
+           prompt("what's your age?")
+        })
+    </script>
+  </body>
+  </html>

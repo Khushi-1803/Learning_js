@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SetTimeOut and ClearTimeOut</title>
+</head>
+<body>
+    <div class="container">
+       Time now is <span id="time"></isspan> 
+    </div>
+    
+    <script>
+        console.log("this is javascript");
+
+        function greet(name,byeText){
+            console.log("Good Morning" + name+" " +byeText);
+        }
+        // intervalId=setTimeout(greet,5000,"Harry","Take Care");
+        // console.log(intervalId);
+        // clearTimeout(intervalId);
+        // intervalId=setInterval(greet,1000,"harry","bye");
+        // clearTimeout(intervalId);
+
+        function displayTime(){
+            time=new Date();
+            console.log(time);
+            document.getElementById('time').innerHTML=time; 
+        }
+
+        setInterval(displayTime,1000);
+    </script>
+    
+</body>
+</html>

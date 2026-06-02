@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    class Employee{
+        login(){
+            console.log("employee has logged in")
+        }
+        logout(){
+            console.log("employee has loggedout") 
+        }
+        requestLeaves(leaves){
+            console.log(`employee has requested ${leaves} leaves`)
+        }
+    }
+    class Programmer extends Employee{
+        requestCofee(x){
+            console.log(`Employee has requested ${x} coffess`) 
+        }
+        // requestLeaves(leaves){
+        //     super.requestLeaves(4)
+        // }
+    }
+    let e=new Programmer
+    e.login()
+    e.requestLeaves(3)
+
+</script>
+</body>
+</html>    

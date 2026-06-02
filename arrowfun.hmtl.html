@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body><div class="container">
+    <p>This is about arrow functions</p>
+</div>
+<body>
+    <script>
+   let greet=()=> {
+        console.log("HELLO");
+    }
+    let sum = (a,b)=>a+b;
+    let half = a =>a/2;
+    greet();
+    setTimeout(()=> {
+        console.log("we are inside SetTimeOut")
+    },3000);
+    let obj1={
+        greeting:"good morning",
+        names: ["khushi","kanika"],
+        speak(){
+            this.names.forEach((student)=>{
+                console.log(this.greeting+ "hello"+ student);
+            });
+        }
+    }
+    obj1.speak();
+
+
+    const x = {
+        name:"khushi",
+        role:"b.tech student",
+        why:"idk",
+     
+        show: function() {
+            setTimeout(() =>{
+                console.log(`The name is ${this.name}\n The role is ${this.role}\n Why?? ${this.why}`);
+
+            },2000)
+        }
+    }
+    x.show()
+     
+
+
+
+</script>  
+</body>
+</html>
